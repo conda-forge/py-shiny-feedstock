@@ -1,5 +1,5 @@
 {% set name = "shiny" %}
-{% set version = "1.9.0" %}
+{% set version = "1.10.1" %}
 
 package:
   name: {{ name|lower }}
@@ -7,10 +7,10 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/shiny-{{ version }}.tar.gz
-  sha256: bd5e9bc47af0d8bf0ec856a825fe6906d02117620b6d8a3e1c28c2da11248bcf
+  sha256: 484bea960e45f3f152fad1470aac9cc3e3a3da054774c11551672d7506dd64fa
 
 build:
-  number: 1
+  number: 0
   noarch: python
   entry_points:
     - shiny = shiny._main:main
